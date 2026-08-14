@@ -1,0 +1,4 @@
+go test fuzz v1
+string("2020-0120-01--0\xe3\f\x98k\xe8\xa01")
+string("2025-12-31")
+[]byte("\xfa\xadτÿ₧B")
