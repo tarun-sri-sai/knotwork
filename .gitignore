@@ -1,0 +1,5 @@
+# Fuzz corpus directories (created by `go test -fuzz`)
+.fuzz/
+*_seed_dir/
+*_corpus/
+*fuzzfile
