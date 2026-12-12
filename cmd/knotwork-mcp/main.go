@@ -81,7 +81,7 @@ var rootCmd = &cobra.Command{
 		server := mcp.NewServer(
 			&mcp.Implementation{
 				Name:    "knotwork",
-				Version: "v1.1.1",
+				Version: "v1.1.2",
 			},
 			&mcp.ServerOptions{
 				Instructions: `
@@ -113,7 +113,7 @@ Instructions:
 
 		mcp.AddTool(server, &mcp.Tool{
 			Name:        "todos",
-			Description: "Query the user's to-do's."
+			Description: "Query the user's to-do's.",
 		}, Todos)
 
 		return server.Run(context.Background(), &mcp.StdioTransport{})

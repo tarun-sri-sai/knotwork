@@ -2,6 +2,10 @@
 
 All notable changes to `knotwork` will be documented in this file.
 
+## [v1.1.2]
+
+- Moves task usage guidance into the MCP server instructions and simplifies the `todos` tool description.
+
 ## [v1.1.1]
 
 - Enhances the description of the `todos` tool in `knotwork-mcp` for clarity.

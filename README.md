@@ -1,4 +1,4 @@
-# Knotwork v1.1.1
+# Knotwork v1.1.2
 
 Progress tracking made faster, simpler, and better.
 
