@@ -81,7 +81,7 @@ var rootCmd = &cobra.Command{
 		server := mcp.NewServer(
 			&mcp.Implementation{
 				Name:    "knotwork",
-				Version: "v1.1.2",
+				Version: "v1.1.3",
 			},
 			&mcp.ServerOptions{
 				Instructions: `

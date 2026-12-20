@@ -2,6 +2,10 @@
 
 All notable changes to `knotwork` will be documented in this file.
 
+## [v1.1.3]
+
+- Bumps `github.com/go-git/go-git/v5` from 5.19.1 to 5.19.2.
+
 ## [v1.1.2]
 
 - Moves task usage guidance into the MCP server instructions and simplifies the `todos` tool description.
